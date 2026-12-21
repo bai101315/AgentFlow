@@ -148,4 +148,6 @@ See [docs/ROADMAP.md](docs/ROADMAP.md) for the next phase: evaluation harness, p
 
 ## License
 
-See [LICENSE](LICENSE).
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (upstream: [the-shop/mitnc](https://github.com/the-shop/mitnc)).
+
+Third-party components included in this repository remain under their own licenses.
